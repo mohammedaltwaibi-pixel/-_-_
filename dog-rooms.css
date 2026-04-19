@@ -1,0 +1,111 @@
+@import url("./theme.css");
+
+#packages {
+    padding: 56px 0 24px;
+    text-align: center;
+}
+
+.package-filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 14px;
+    align-items: end;
+    margin: 24px 0 18px;
+    padding: 18px;
+    border-radius: var(--radius-lg);
+    background: rgba(255, 255, 255, 0.52);
+}
+
+.package-filters label {
+    margin-bottom: 0;
+}
+
+.packages-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 10px;
+}
+
+.package {
+    padding: 18px;
+    text-align: right;
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    box-shadow: var(--shadow);
+}
+
+.package[hidden] {
+    display: none;
+}
+
+.package img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 22px;
+    margin-bottom: 16px;
+}
+
+.package h3 {
+    margin: 0 0 10px;
+    color: var(--surface-dark);
+}
+
+.package ul {
+    margin: 0 0 22px;
+    padding: 0;
+    list-style: none;
+}
+
+.package li {
+    position: relative;
+    margin-bottom: 10px;
+    padding-right: 22px;
+    color: var(--muted);
+}
+
+.package li::before {
+    content: "";
+    position: absolute;
+    top: 11px;
+    right: 0;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+.cta-button,
+.details-button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.custom-packages {
+    margin: 28px auto 18px;
+    max-width: 760px;
+    padding: 18px 20px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.5);
+    color: var(--muted);
+}
+
+#packages > .cta-button:last-child {
+    min-width: 220px;
+}
+
+@media (max-width: 980px) {
+    .package-filters,
+    .packages-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .package-filters,
+    .packages-container {
+        grid-template-columns: 1fr;
+    }
+}

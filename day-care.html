@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>احجز لكلبك - فندق Loving Homes للكلاب</title>
+    <link rel="stylesheet" href="../css/Book Your Dog.css">
+</head>
+<body>
+    <header>
+        <h1>احجز إقامة لكلبك</h1>
+        <nav>
+            <ul>
+                <li><a href="../html/Dog Packages.html">العودة إلى الباقات</a></li>
+                <li><a href="../html/Home.html">الرئيسية</a></li>
+                <li><a href="../html/Contact us.html">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="checkout">
+        <div class="checkout-container">
+            <h2>تفاصيل الحجز</h2>
+            <p class="form-intro">املأ النموذج التالي لاختيار الباقة المناسبة وتحديد مدة الإقامة مع ملخص حي للحجز.</p>
+            <div class="booking-layout">
+                <form id="bookingForm">
+                    <label for="package">اختر الباقة:</label>
+                    <select id="package" name="package" required>
+                        <option value="premium">الباقة المميزة</option>
+                        <option value="classic">الباقة الكلاسيكية</option>
+                        <option value="day_care">باقة الرعاية اليومية</option>
+                        <option value="overnight">باقة الإقامة الليلية</option>
+                        <option value="long_stay">باقة الإقامة الطويلة</option>
+                        <option value="premium_care">باقة العناية المميزة</option>
+                    </select>
+
+                    <label for="name">اسم المالك الكامل:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">البريد الإلكتروني:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">رقم الهاتف:</label>
+                    <input type="tel" id="phone" name="phone" required>
+
+                    <label for="dog_name">اسم الكلب:</label>
+                    <input type="text" id="dog_name" name="dog_name" required>
+
+                    <label for="dog_breed">نوع / سلالة الكلب:</label>
+                    <input type="text" id="dog_breed" name="dog_breed" required>
+
+                    <label for="arrival">تاريخ الوصول:</label>
+                    <input type="date" id="arrival" name="arrival" required>
+
+                    <label for="departure">تاريخ المغادرة:</label>
+                    <input type="date" id="departure" name="departure" required>
+
+                    <label for="notes">ملاحظات إضافية:</label>
+                    <textarea id="notes" name="notes" rows="4" placeholder="اكتب أي معلومات مهمة عن الكلب مثل الطعام أو الحالة الصحية أو السلوك"></textarea>
+
+                    <button type="submit" class="cta-button">إرسال طلب الحجز</button>
+                </form>
+
+                <aside class="booking-summary" aria-live="polite">
+                    <h3>ملخص الحجز</h3>
+                    <p><strong>الباقة:</strong> <span id="summaryPackage">غير محددة بعد</span></p>
+                    <p><strong>مدة الإقامة:</strong> <span id="summaryDuration">-</span></p>
+                    <p><strong>الوصول:</strong> <span id="summaryArrival">-</span></p>
+                    <p><strong>المغادرة:</strong> <span id="summaryDeparture">-</span></p>
+                    <p class="summary-note">سيتم استخدام هذه البيانات لتجهيز خطة رعاية مناسبة لكلبك.</p>
+                </aside>
+            </div>
+            <div id="bookingMessage" class="status-message hidden" aria-live="polite"></div>
+        </div>
+    </section>
+
+    <script src="../JavaScript/main.js"></script>
+    <script src="../JavaScript/booking-form.js"></script>
+
+    <footer>
+        <p>by mohmmad</p>
+    </footer>
+</body>
+</html>

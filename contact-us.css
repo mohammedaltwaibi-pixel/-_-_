@@ -1,0 +1,81 @@
+@import url("./theme.css");
+
+#checkout {
+    padding: 56px 0 24px;
+}
+
+.checkout-container {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 28px;
+    border-radius: 30px;
+    background: var(--surface);
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    box-shadow: var(--shadow);
+}
+
+.checkout-container h2 {
+    margin-top: 0;
+    text-align: center;
+    color: var(--surface-dark);
+}
+
+.form-intro {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.booking-layout {
+    display: grid;
+    grid-template-columns: minmax(280px, 1.35fr) minmax(240px, 0.85fr);
+    gap: 22px;
+}
+
+form {
+    display: grid;
+    gap: 4px;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.booking-summary {
+    align-self: start;
+    padding: 18px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.62);
+}
+
+.booking-summary h3 {
+    margin-top: 0;
+    color: var(--surface-dark);
+}
+
+.booking-summary p {
+    margin: 0 0 12px;
+    color: var(--muted);
+}
+
+.summary-note {
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+}
+
+.cta-button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+@media (max-width: 820px) {
+    .booking-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .checkout-container {
+        padding: 22px 18px;
+    }
+}

@@ -1,0 +1,71 @@
+@import url("./theme.css");
+
+#intro {
+    padding: 52px 0 22px;
+    text-align: center;
+}
+
+#stadiums {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.stadium {
+    padding: 18px;
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow: var(--shadow);
+}
+
+.stadium img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 22px;
+    margin-bottom: 14px;
+}
+
+.stadium h3 {
+    margin: 0 0 10px;
+    color: var(--surface-dark);
+}
+
+.stadium p {
+    margin: 0;
+    color: var(--muted);
+}
+
+#cta {
+    margin-top: 34px;
+    padding: 34px;
+    text-align: center;
+    border-radius: 32px;
+    background:
+        linear-gradient(135deg, rgba(35, 64, 56, 0.92), rgba(53, 90, 79, 0.9)),
+        linear-gradient(180deg, rgba(255, 217, 177, 0.2), transparent);
+    color: #fff8ef;
+    box-shadow: var(--shadow);
+}
+
+#cta p {
+    margin: 0 auto 20px;
+    max-width: 620px;
+    color: rgba(255, 248, 239, 0.84);
+}
+
+@media (max-width: 980px) {
+    #stadiums {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    #stadiums {
+        grid-template-columns: 1fr;
+    }
+
+    #cta {
+        padding: 22px 18px;
+    }
+}

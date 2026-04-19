@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فندق Loving Homes للكلاب - الرئيسية</title>
+    <link rel="stylesheet" href="../css/Home.css">
+</head>
+<body>
+    <header>
+        <h1>مرحبًا بكم في فندق <span class="highlight">Loving Homes</span> للكلاب</h1>
+        <nav>
+            <ul>
+<li><a href="../html/Home.html">الرئيسية</a></li>
+<li><a href="../html/About Our Hotel.html">عن الفندق</a></li>
+<li><a href="../html/Dog Services.html">الخدمات</a></li>
+<li><a href="../html/Dog Packages.html">الباقات</a></li>
+<li><a href="../html/Dog Rooms.html">غرف الكلاب</a></li>
+<li><a href="../html/Play Areas.html">مناطق اللعب</a></li>
+<li><a href="../html/Dog Activities.html">أنشطة الكلاب</a></li>
+<li><a href="../html/Grooming & Spa.html">التنظيف والعناية</a></li>
+<li><a href="../html/Book Your Dog.html">احجز لكلبك</a></li>
+<li><a href="../html/Contact us.html">اتصل بنا</a></li>
+<li><a href="../html/FAQ.html">الأسئلة الشائعة</a></li>
+<li><a href="../html/Dog Care Tips.html">نصائح العناية بالكلاب</a></li>
+<li><a href="../html/privacy policy.html">سياسة الخصوصية</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="hero">
+        <div class="hero-overlay">
+            <h2>مكان آمن ومريح لكلبك</h2>
+            <p>فندق Loving Homes يقدم رعاية متكاملة للكلاب مع إقامة مريحة، مناطق لعب آمنة، وخدمات عناية يومية بواجهة واضحة وسهلة الاستخدام.</p>
+            <a href="../html/Dog Packages.html" class="cta-button">استكشف الباقات</a>
+        </div>
+    </section>
+
+    <section id="home-metrics">
+        <div class="metric-card">
+            <span class="metric-number" data-target="17">0</span>
+            <span class="metric-label">صفحة خدمة متكاملة</span>
+        </div>
+        <div class="metric-card">
+            <span class="metric-number" data-target="7">0</span>
+            <span class="metric-label">أيام رعاية في الأسبوع</span>
+        </div>
+        <div class="metric-card">
+            <span class="metric-number" data-target="3">0</span>
+            <span class="metric-label">مسارات رئيسية للحجز والتواصل</span>
+        </div>
+        <div class="metric-card">
+            <span class="metric-number" data-target="100">0</span>
+            <span class="metric-label">تركيز على راحة الكلب والمالك</span>
+        </div>
+    </section>
+    
+    <section id="features">
+        <h2>لماذا تختار فندق <span class="highlight">Loving Homes</span> للكلاب؟</h2>
+
+        <div class="feature">
+            <img src="../images/14.jpg" alt="منطقة لعب للكلاب">
+            <h3>مناطق لعب آمنة</h3>
+            <p>نوفر مناطق لعب داخلية وخارجية آمنة حيث يمكن للكلاب اللعب والجري بحرية ضمن إشراف منظم.</p>
+        </div>
+
+        <div class="feature">
+            <img src="../images/2.jpg" alt="غرف مريحة للكلاب">
+            <h3>غرف مريحة</h3>
+            <p>غرف نظيفة ومريحة مصممة خصيصًا لتوفير الراحة والهدوء لكلبك أثناء الإقامة.</p>
+        </div>
+
+        <div class="feature">
+            <img src="../images/1.jpg" alt="خدمات العناية بالكلاب">
+            <h3>خدمات العناية والتنظيف</h3>
+            <p>نقدم خدمات تنظيف وعناية متكاملة تشمل الغسل والعناية بالفرو والأظافر حسب احتياج كل كلب.</p>
+        </div>
+    </section>
+
+    <section id="journey">
+        <h2>كيف تتم التجربة؟</h2>
+        <div class="journey-grid">
+            <article class="journey-step">
+                <span>01</span>
+                <h3>اختر الباقة المناسبة</h3>
+                <p>اختر بين باقات الإقامة، الرعاية اليومية، أو باقات العناية الخاصة بحسب احتياج كلبك.</p>
+            </article>
+            <article class="journey-step">
+                <span>02</span>
+                <h3>أدخل تفاصيل الحجز</h3>
+                <p>أرسل بيانات الكلب والمالك وتواريخ الإقامة للحصول على خطة رعاية مناسبة وواضحة.</p>
+            </article>
+            <article class="journey-step">
+                <span>03</span>
+                <h3>احصل على تحديثات مستمرة</h3>
+                <p>خلال الإقامة ستحصل على تحديثات وملخص واضح عن الرعاية والنشاطات والجدول اليومي.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <h2>ما الذي يميز التجربة؟</h2>
+        <div class="testimonial-grid">
+            <article class="testimonial-card">
+                <p>التصفح بين الصفحات واضح، والوصول إلى الباقات والحجز يتم بخطوات مباشرة ومفهومة.</p>
+                <strong>سهولة استخدام عالية</strong>
+            </article>
+            <article class="testimonial-card">
+                <p>المعلومات موزعة بشكل منظم يساعد المالك على معرفة الفرق بين الخدمات بسرعة.</p>
+                <strong>وضوح في عرض الخدمات</strong>
+            </article>
+            <article class="testimonial-card">
+                <p>نموذج الحجز يقدم ملخصًا فوريًا لتقليل الأخطاء وتحسين تجربة المستخدم قبل الإرسال.</p>
+                <strong>تجربة حجز أقوى</strong>
+            </article>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>تواصل معنا</h2>
+        <p>للمزيد من المعلومات حول خدمات الفندق أو الباقات المتوفرة، لا تتردد في التواصل معنا.</p>
+        <a href="../html/Contact us.html" class="cta-button">اتصل بنا الآن</a>
+    </section>
+    
+    <footer>
+        <p>by mohmmad</p>
+    </footer>
+    
+    <script src="../JavaScript/main.js"></script>
+    <script src="../JavaScript/home-metrics.js"></script>
+</body>
+</html>

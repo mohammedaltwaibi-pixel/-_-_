@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سياسة الخصوصية - فندق Loving Homes للكلاب</title>
+    <link rel="stylesheet" href="../css/privacy policy.css">
+</head>
+<body>
+
+<header>
+    <h1>سياسة الخصوصية</h1>
+
+    <nav>
+        <ul>
+<li><a href="../html/Home.html">الرئيسية</a></li>
+<li><a href="../html/About Our Hotel.html">عن الفندق</a></li>
+<li><a href="../html/Dog Services.html">الخدمات</a></li>
+<li><a href="../html/Dog Packages.html">الباقات</a></li>
+<li><a href="../html/Dog Rooms.html">غرف الكلاب</a></li>
+<li><a href="../html/Play Areas.html">مناطق اللعب</a></li>
+<li><a href="../html/Dog Activities.html">أنشطة الكلاب</a></li>
+<li><a href="../html/Grooming & Spa.html">التنظيف والعناية</a></li>
+<li><a href="../html/Book Your Dog.html">احجز لكلبك</a></li>
+<li><a href="../html/Contact us.html">اتصل بنا</a></li>
+<li><a href="../html/FAQ.html">الأسئلة الشائعة</a></li>
+<li><a href="../html/Dog Care Tips.html">نصائح العناية بالكلاب</a></li>
+<li><a href="../html/privacy policy.html">سياسة الخصوصية</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<section id="privacy">
+
+<h2>سياسة الخصوصية</h2>
+
+<p>
+في فندق Loving Homes للكلاب نحن نحترم خصوصية المستخدمين
+ونلتزم بحماية جميع البيانات التي يتم مشاركتها معنا.
+</p>
+
+<div class="privacy-container">
+
+<div class="privacy-box">
+<h3>المعلومات التي نقوم بجمعها</h3>
+<p>
+قد نقوم بجمع معلومات مثل الاسم، البريد الإلكتروني،
+ورقم الهاتف عند قيامك بحجز إقامة لكلبك أو التواصل معنا.
+</p>
+</div>
+
+<div class="privacy-box">
+<h3>كيف نستخدم معلوماتك؟</h3>
+<p>
+نستخدم المعلومات لتحسين خدماتنا، إدارة حجوزات الكلاب،
+والتواصل مع العملاء بخصوص الخدمات أو الاستفسارات.
+</p>
+</div>
+
+<div class="privacy-box">
+<h3>مشاركة البيانات</h3>
+<p>
+لا نقوم بمشاركة بيانات المستخدمين مع أي أطراف خارجية
+إلا في الحالات الضرورية أو عند طلب قانوني.
+</p>
+</div>
+
+<div class="privacy-box">
+<h3>حقوقك</h3>
+<p>
+يمكنك طلب تعديل أو حذف بياناتك في أي وقت
+من خلال التواصل معنا عبر صفحة اتصل بنا.
+</p>
+</div>
+
+<div class="privacy-box">
+<h3>أمان البيانات</h3>
+<p>
+نقوم باتخاذ إجراءات أمنية مناسبة لحماية المعلومات
+من الوصول غير المصرح به أو التعديل غير القانوني.
+</p>
+</div>
+
+<div class="privacy-box">
+<h3>ملفات تعريف الارتباط (Cookies)</h3>
+<p>
+قد يستخدم الموقع ملفات تعريف الارتباط لتحسين تجربة المستخدم،
+ويمكنك تعطيلها من إعدادات المتصفح.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>by mohmmad</p>
+</footer>
+
+<script src="../JavaScript/main.js"></script>
+</body>
+</html>

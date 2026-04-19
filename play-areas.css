@@ -1,0 +1,73 @@
+@import url("./theme.css");
+
+#package-details {
+    padding: 54px 0 24px;
+}
+
+.package-container {
+    display: grid;
+    grid-template-columns: minmax(280px, 1.05fr) minmax(280px, 1fr);
+    gap: 28px;
+    align-items: center;
+    padding: 22px;
+    border-radius: 32px;
+    background: var(--surface);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow: var(--shadow);
+}
+
+.package-container img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 26px;
+}
+
+.details h2,
+.details h3 {
+    color: var(--surface-dark);
+    margin-top: 0;
+}
+
+.details p {
+    color: var(--muted);
+}
+
+.details ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.details li {
+    position: relative;
+    margin-bottom: 12px;
+    padding: 14px 18px 14px 14px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.56);
+    color: var(--text);
+}
+
+.details li::before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    right: 8px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+@media (max-width: 860px) {
+    .package-container {
+        grid-template-columns: 1fr;
+    }
+}
